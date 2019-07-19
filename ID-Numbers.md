@@ -5,4 +5,4 @@
 |   100-299      | Techs       | T      |
 |   300-599      | Wirings     | W      |
 |   600-799      | Pending**   |****    |
-|   800-999      | Admins      | SU     |
+|   800-999      | Admins      | A      |
